@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para ti, Debora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">Nuestro rincón</p>
+    <h1>Cartas para ti</h1>
+    <p class="subtitle">Un lugar donde quedan guardadas las palabras que no quiero que se pierdan.</p>
+  </header>
+
+  <main class="container">
+    <div id="filtros" class="filtros" aria-label="Filtrar cartas"></div>
+    <section id="grid-cartas" class="grid-cartas"></section>
+  </main>
+
+  <!-- Modal para leer la carta -->
+  <div id="modal-carta" class="modal oculto" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+    <div class="modal-fondo" id="cerrar-fondo"></div>
+    <article class="hoja-carta">
+      <button id="cerrar-modal" class="btn-cerrar" aria-label="Cerrar carta">×</button>
+      <p id="modal-fecha" class="carta-fecha"></p>
+      <h2 id="modal-titulo" class="carta-titulo"></h2>
+      <div id="modal-contenido" class="carta-contenido"></div>
+      <p id="modal-firma" class="carta-firma"></p>
+    </article>
+  </div>
+
+  <footer class="footer">
+    <p>Hecho con cariño</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
