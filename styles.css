@@ -1,0 +1,221 @@
+:root {
+  --bg: #faf6f1;
+  --papel: #fffdf9;
+  --texto: #2d2522;
+  --suave: #75655e;
+  --acento: #a65446;
+  --borde: #e8ddd1;
+  --sombra: 0 10px 30px rgba(45, 37, 34, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--bg);
+  color: var(--texto);
+  line-height: 1.65;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  text-align: center;
+  padding: 4.5rem 1.5rem 2.5rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.75rem;
+  color: var(--acento);
+  margin-bottom: 0.5rem;
+}
+
+h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.6rem, 6vw, 4rem);
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 0.75rem;
+}
+
+.subtitle {
+  color: var(--suave);
+  max-width: 480px;
+  margin: 0 auto;
+  font-size: 0.98rem;
+}
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.25rem 4rem;
+  flex: 1;
+}
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 2.25rem;
+}
+
+.btn-filtro {
+  border: 1px solid var(--borde);
+  background: transparent;
+  color: var(--suave);
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-filtro:hover,
+.btn-filtro.activo {
+  background: var(--acento);
+  border-color: var(--acento);
+  color: #fff;
+}
+
+.grid-cartas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.tarjeta-carta {
+  background: var(--papel);
+  border: 1px solid var(--borde);
+  border-radius: 14px;
+  padding: 1.6rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.tarjeta-carta:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--sombra);
+  border-color: #d9b8ae;
+}
+
+.tarjeta-etiqueta {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--acento);
+  font-weight: 500;
+}
+
+.tarjeta-carta h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
+.tarjeta-fecha {
+  font-size: 0.82rem;
+  color: var(--suave);
+}
+
+.tarjeta-extracto {
+  font-size: 0.9rem;
+  color: var(--suave);
+  margin-top: 0.35rem;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modal.oculto {
+  display: none;
+}
+
+.modal-fondo {
+  position: absolute;
+  inset: 0;
+  background: rgba(45, 37, 34, 0.55);
+  backdrop-filter: blur(4px);
+}
+
+.hoja-carta {
+  position: relative;
+  background: var(--papel);
+  width: 100%;
+  max-width: 640px;
+  max-height: 85vh;
+  overflow-y: auto;
+  border-radius: 16px;
+  padding: 2.5rem 2.25rem;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+  border: 1px solid var(--borde);
+  z-index: 1;
+}
+
+.btn-cerrar {
+  position: sticky;
+  top: 0;
+  float: right;
+  border: none;
+  background: var(--bg);
+  color: var(--texto);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.carta-fecha {
+  font-size: 0.85rem;
+  color: var(--suave);
+  margin-bottom: 0.25rem;
+}
+
+.carta-titulo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.2rem;
+  color: var(--acento);
+  margin-bottom: 1.5rem;
+  line-height: 1.15;
+}
+
+.carta-contenido p {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.carta-firma {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1.4rem;
+  text-align: right;
+  margin-top: 2rem;
+  color: var(--texto);
+}
+
+.footer {
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.82rem;
+  color: var(--suave);
+}
