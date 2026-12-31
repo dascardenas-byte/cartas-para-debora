@@ -4,7 +4,7 @@ const FECHA_INICIO = new Date(2025, 2, 31, 0, 0, 0);
 const cartas = [
   {
     id: 1,
-    titulo: "Para cuando necesites recordar lo mucho que te quiero",
+    titulo: "Para cuando necesites recordar lo mucho que te amo quiero y adoro",
     fecha: "31 de diciembre de 2026",
     etiqueta: "Cotidianas",
     extracto: "Una nota corta para cerrar el año agradeciendo todo lo que hemos vivido.",
@@ -17,16 +17,21 @@ const cartas = [
   },
   {
     id: 2,
-    titulo: "Nuestro aniversario",
-    fecha: "31 de marzo de 2026",
+      {
+    id: 4,
+    titulo: "Todo lo que nos dejó este 2026",
+    fecha: "31 de diciembre de 2026",
     etiqueta: "Fechas especiales",
-    extracto: "Celebrando otro capítulo desde aquel día en que empezamos.",
-    firma: "Siempre tuyo, Diego.",
+    extracto: "Un resumen de nuestros viajes, descubrimientos y todas las comidas ricas de este año.",
+    firma: "Por muchos años más comiendo y viajando juntos, Diego.",
     parrafos: [
-      "Escribe aquí los párrafos que quieras para esta fecha especial.",
-      "Solo agrega más líneas entre comillas separadas por coma."
+      "Si miro hacia atrás y pienso en este 2026, me sale una sonrisa al tiro. No solo por el tiempo que ya llevamos desde aquel 31 de marzo de 2025, sino por la cantidad de recuerdos nuevos que sumamos en estos doce meses.",
+      "Gracias por cada viaje que hicimos juntos, por las risas en el camino y por animarte a descubrir lugares y cosas nuevas conmigo. A tu lado hasta el plan más improvisado termina siendo el mejor panorama.",
+      "Y bueno, imposible no mencionar un clásico nuestro: todo lo que comimos este año jajaja. Ya sea probando algo distinto o repitiendo nuestros favoritos de siempre, cualquier comida sabe mejor cuando es contigo y nos quedamos conversando de la vida.",
+      "Ojalá el 2027 venga igual o mejor: con más rutas por recorrer, más cosas por descubrir y, obviamente, muchos más antojos compartidos. Gracias por hacer de este año uno inolvidable."
     ]
-  }
+  },
+
 ];
 
 function actualizarContador() {
