@@ -1,4 +1,6 @@
-// Agrega tus cartas nuevas al inicio de esta lista
+// Fecha de inicio: 31 de marzo de 2025 (mes 2 porque en JS enero = 0)
+const FECHA_INICIO = new Date(2025, 2, 31, 0, 0, 0);
+
 const cartas = [
   {
     id: 1,
@@ -26,6 +28,17 @@ const cartas = [
     ]
   }
 ];
+
+function actualizarContador() {
+  const ahora = new Date();
+  const diffMs = Math.max(0, ahora - FECHA_INICIO);
+  const totalDias = Math.floor(diffMs / (1000 * 60 * 60 * 24));
+  const horas = Math.floor((diffMs / (1000 * 60 * 60)) % 24);
+  const minutos = Math.floor((diffMs / (1000 * 60)) % 60);
+
+  document.getElementById("dias-juntos").textContent = totalDias.toLocaleString("es-CL");
+  document.getElementById("tiempo-detalle").textContent = `${horas} h · ${minutos} min`;
+}
 
 const gridCartas = document.getElementById("grid-cartas");
 const filtrosContenedor = document.getElementById("filtros");
@@ -108,5 +121,7 @@ document.addEventListener("keydown", e => {
   }
 });
 
+actualizarContador();
+setInterval(actualizarContador, 60000);
 renderFiltros();
 renderCartas();
