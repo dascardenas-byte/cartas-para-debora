@@ -23,10 +23,10 @@ const cartas = [
     extracto: "Un resumen de nuestros viajes, descubrimientos y todas las comidas ricas de este año.",
     firma: "Por muchos años más comiendo y viajando juntos, Diego.",
     parrafos: [
-      "Si miro hacia atrás y pienso en este 2026, me sale una sonrisa al tiro. No solo por el tiempo que ya llevamos desde aquel 20 de septiembre de 2024, sino por la cantidad de recuerdos nuevos que sumamos en estos doce meses.",
+      "Si miro hacia atrás y pienso en este 2026, me sale una sonrisa al tiro. Todo empezó cuando nos conocimos un 20 de septiembre de 2024, y desde ahí no he dejado de agradecer la cantidad de recuerdos nuevos que sumamos en estos doce meses.",
       "Gracias por cada viaje que hicimos juntos, por las risas en el camino y por animarte a descubrir lugares y cosas nuevas conmigo. A tu lado hasta el plan más improvisado termina siendo el mejor panorama.",
-      "Y bueno, imposible no mencionar un clásico nuestro. Todo lo que comimos este año jajaja. Ya sea probando algo distinto o repitiendo nuestros favoritos de siempre, cualquier comida sabe mejor cuando es contigo y nos quedamos conversando de la vida.",
-      "Ojalá el 2027 venga igual o mejor: con más rutas por recorrer, más cosas por descubrir y obviamente, muchos más antojos compartidos. Gracias por hacer de este año uno inolvidable."
+      "Y bueno, imposible no mencionar un clásico nuestro: todo lo que comimos este año jajaja. Ya sea probando algo distinto o repitiendo nuestros favoritos de siempre, cualquier comida sabe mejor cuando es contigo y nos quedamos conversando de la vida.",
+      "Ojalá el 2027 venga igual o mejor: con más rutas por recorrer, más cosas por descubrir y, obviamente, muchos más antojos compartidos. Gracias por hacer de este año uno inolvidable."
     ]
   }
 ];
