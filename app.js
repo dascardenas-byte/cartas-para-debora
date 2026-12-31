@@ -17,8 +17,6 @@ const cartas = [
   },
   {
     id: 2,
-      {
-    id: 4,
     titulo: "Todo lo que nos dejó este 2026",
     fecha: "31 de diciembre de 2026",
     etiqueta: "Fechas especiales",
